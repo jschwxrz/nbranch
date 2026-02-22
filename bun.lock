@@ -1,0 +1,786 @@
+{
+  "lockfileVersion": 1,
+  "configVersion": 0,
+  "workspaces": {
+    "": {
+      "name": "nbranch",
+      "dependencies": {
+        "@types/stopword": "^2.0.3",
+        "compromise": "^14.14.5",
+        "stopword": "^3.1.5",
+      },
+      "devDependencies": {
+        "@biomejs/biome": "^2.4.4",
+        "@types/bun": "^1.3.9",
+        "@typescript/native-preview": "^7.0.0-dev",
+        "tsdown": "^0.12.5",
+        "typescript": "^5.9.3",
+      },
+    },
+  },
+  "packages": {
+    "@babel/generator": [
+      "@babel/generator@7.29.1",
+      "",
+      {
+        "dependencies": {
+          "@babel/parser": "^7.29.0",
+          "@babel/types": "^7.29.0",
+          "@jridgewell/gen-mapping": "^0.3.12",
+          "@jridgewell/trace-mapping": "^0.3.28",
+          "jsesc": "^3.0.2",
+        },
+      },
+      "sha512-qsaF+9Qcm2Qv8SRIMMscAvG4O3lJ0F1GuMo5HR/Bp02LopNgnZBC/EkbevHFeGs4ls/oPz9v+Bsmzbkbe+0dUw==",
+    ],
+
+    "@babel/helper-string-parser": [
+      "@babel/helper-string-parser@7.27.1",
+      "",
+      {},
+      "sha512-qMlSxKbpRlAridDExk92nSobyDdpPijUq2DW6oDnUqd0iOGxmQjyqhMIihI9+zv4LPyZdRje2cavWPbCbWm3eA==",
+    ],
+
+    "@babel/helper-validator-identifier": [
+      "@babel/helper-validator-identifier@7.28.5",
+      "",
+      {},
+      "sha512-qSs4ifwzKJSV39ucNjsvc6WVHs6b7S03sOh2OcHF9UHfVPqWWALUsNUVzhSBiItjRZoLHx7nIarVjqKVusUZ1Q==",
+    ],
+
+    "@babel/parser": [
+      "@babel/parser@7.29.0",
+      "",
+      {
+        "dependencies": { "@babel/types": "^7.29.0" },
+        "bin": "./bin/babel-parser.js",
+      },
+      "sha512-IyDgFV5GeDUVX4YdF/3CPULtVGSXXMLh1xVIgdCgxApktqnQV0r7/8Nqthg+8YLGaAtdyIlo2qIdZrbCv4+7ww==",
+    ],
+
+    "@babel/types": [
+      "@babel/types@7.29.0",
+      "",
+      {
+        "dependencies": {
+          "@babel/helper-string-parser": "^7.27.1",
+          "@babel/helper-validator-identifier": "^7.28.5",
+        },
+      },
+      "sha512-LwdZHpScM4Qz8Xw2iKSzS+cfglZzJGvofQICy7W7v4caru4EaAmyUuO6BGrbyQ2mYV11W0U8j5mBhd14dd3B0A==",
+    ],
+
+    "@biomejs/biome": [
+      "@biomejs/biome@2.4.4",
+      "",
+      {
+        "optionalDependencies": {
+          "@biomejs/cli-darwin-arm64": "2.4.4",
+          "@biomejs/cli-darwin-x64": "2.4.4",
+          "@biomejs/cli-linux-arm64": "2.4.4",
+          "@biomejs/cli-linux-arm64-musl": "2.4.4",
+          "@biomejs/cli-linux-x64": "2.4.4",
+          "@biomejs/cli-linux-x64-musl": "2.4.4",
+          "@biomejs/cli-win32-arm64": "2.4.4",
+          "@biomejs/cli-win32-x64": "2.4.4",
+        },
+        "bin": { "biome": "bin/biome" },
+      },
+      "sha512-tigwWS5KfJf0cABVd52NVaXyAVv4qpUXOWJ1rxFL8xF1RVoeS2q/LK+FHgYoKMclJCuRoCWAPy1IXaN9/mS61Q==",
+    ],
+
+    "@biomejs/cli-darwin-arm64": [
+      "@biomejs/cli-darwin-arm64@2.4.4",
+      "",
+      { "os": "darwin", "cpu": "arm64" },
+      "sha512-jZ+Xc6qvD6tTH5jM6eKX44dcbyNqJHssfl2nnwT6vma6B1sj7ZLTGIk6N5QwVBs5xGN52r3trk5fgd3sQ9We9A==",
+    ],
+
+    "@biomejs/cli-darwin-x64": [
+      "@biomejs/cli-darwin-x64@2.4.4",
+      "",
+      { "os": "darwin", "cpu": "x64" },
+      "sha512-Dh1a/+W+SUCXhEdL7TiX3ArPTFCQKJTI1mGncZNWfO+6suk+gYA4lNyJcBB+pwvF49uw0pEbUS49BgYOY4hzUg==",
+    ],
+
+    "@biomejs/cli-linux-arm64": [
+      "@biomejs/cli-linux-arm64@2.4.4",
+      "",
+      { "os": "linux", "cpu": "arm64" },
+      "sha512-V/NFfbWhsUU6w+m5WYbBenlEAz8eYnSqRMDMAW3K+3v0tYVkNyZn8VU0XPxk/lOqNXLSCCrV7FmV/u3SjCBShg==",
+    ],
+
+    "@biomejs/cli-linux-arm64-musl": [
+      "@biomejs/cli-linux-arm64-musl@2.4.4",
+      "",
+      { "os": "linux", "cpu": "arm64" },
+      "sha512-+sPAXq3bxmFwhVFJnSwkSF5Rw2ZAJMH3MF6C9IveAEOdSpgajPhoQhbbAK12SehN9j2QrHpk4J/cHsa/HqWaYQ==",
+    ],
+
+    "@biomejs/cli-linux-x64": [
+      "@biomejs/cli-linux-x64@2.4.4",
+      "",
+      { "os": "linux", "cpu": "x64" },
+      "sha512-R4+ZCDtG9kHArasyBO+UBD6jr/FcFCTH8QkNTOCu0pRJzCWyWC4EtZa2AmUZB5h3e0jD7bRV2KvrENcf8rndBg==",
+    ],
+
+    "@biomejs/cli-linux-x64-musl": [
+      "@biomejs/cli-linux-x64-musl@2.4.4",
+      "",
+      { "os": "linux", "cpu": "x64" },
+      "sha512-gGvFTGpOIQDb5CQ2VC0n9Z2UEqlP46c4aNgHmAMytYieTGEcfqhfCFnhs6xjt0S3igE6q5GLuIXtdQt3Izok+g==",
+    ],
+
+    "@biomejs/cli-win32-arm64": [
+      "@biomejs/cli-win32-arm64@2.4.4",
+      "",
+      { "os": "win32", "cpu": "arm64" },
+      "sha512-trzCqM7x+Gn832zZHgr28JoYagQNX4CZkUZhMUac2YxvvyDRLJDrb5m9IA7CaZLlX6lTQmADVfLEKP1et1Ma4Q==",
+    ],
+
+    "@biomejs/cli-win32-x64": [
+      "@biomejs/cli-win32-x64@2.4.4",
+      "",
+      { "os": "win32", "cpu": "x64" },
+      "sha512-gnOHKVPFAAPrpoPt2t+Q6FZ7RPry/FDV3GcpU53P3PtLNnQjBmKyN2Vh/JtqXet+H4pme8CC76rScwdjDcT1/A==",
+    ],
+
+    "@emnapi/core": [
+      "@emnapi/core@1.8.1",
+      "",
+      {
+        "dependencies": { "@emnapi/wasi-threads": "1.1.0", "tslib": "^2.4.0" },
+      },
+      "sha512-AvT9QFpxK0Zd8J0jopedNm+w/2fIzvtPKPjqyw9jwvBaReTTqPBk9Hixaz7KbjimP+QNz605/XnjFcDAL2pqBg==",
+    ],
+
+    "@emnapi/runtime": [
+      "@emnapi/runtime@1.8.1",
+      "",
+      { "dependencies": { "tslib": "^2.4.0" } },
+      "sha512-mehfKSMWjjNol8659Z8KxEMrdSJDDot5SXMq00dM8BN4o+CLNXQ0xH2V7EchNHV4RmbZLmmPdEaXZc5H2FXmDg==",
+    ],
+
+    "@emnapi/wasi-threads": [
+      "@emnapi/wasi-threads@1.1.0",
+      "",
+      { "dependencies": { "tslib": "^2.4.0" } },
+      "sha512-WI0DdZ8xFSbgMjR1sFsKABJ/C5OnRrjT06JXbZKexJGrDuPTzZdDYfFlsgcCXCyf+suG5QU2e/y1Wo2V/OapLQ==",
+    ],
+
+    "@jridgewell/gen-mapping": [
+      "@jridgewell/gen-mapping@0.3.13",
+      "",
+      {
+        "dependencies": {
+          "@jridgewell/sourcemap-codec": "^1.5.0",
+          "@jridgewell/trace-mapping": "^0.3.24",
+        },
+      },
+      "sha512-2kkt/7niJ6MgEPxF0bYdQ6etZaA+fQvDcLKckhy1yIQOzaoKjBBjSj63/aLVjYE3qhRt5dvM+uUyfCg6UKCBbA==",
+    ],
+
+    "@jridgewell/resolve-uri": [
+      "@jridgewell/resolve-uri@3.1.2",
+      "",
+      {},
+      "sha512-bRISgCIjP20/tbWSPWMEi54QVPRZExkuD9lJL+UIxUKtwVJA8wW1Trb1jMs1RFXo1CBTNZ/5hpC9QvmKWdopKw==",
+    ],
+
+    "@jridgewell/sourcemap-codec": [
+      "@jridgewell/sourcemap-codec@1.5.5",
+      "",
+      {},
+      "sha512-cYQ9310grqxueWbl+WuIUIaiUaDcj7WOq5fVhEljNVgRfOUhY9fy2zTvfoqWsnebh8Sl70VScFbICvJnLKB0Og==",
+    ],
+
+    "@jridgewell/trace-mapping": [
+      "@jridgewell/trace-mapping@0.3.31",
+      "",
+      {
+        "dependencies": {
+          "@jridgewell/resolve-uri": "^3.1.0",
+          "@jridgewell/sourcemap-codec": "^1.4.14",
+        },
+      },
+      "sha512-zzNR+SdQSDJzc8joaeP8QQoCQr8NuYx2dIIytl1QeBEZHJ9uW6hebsrYgbz8hJwUQao3TWCMtmfV8Nu1twOLAw==",
+    ],
+
+    "@napi-rs/wasm-runtime": [
+      "@napi-rs/wasm-runtime@1.1.1",
+      "",
+      {
+        "dependencies": {
+          "@emnapi/core": "^1.7.1",
+          "@emnapi/runtime": "^1.7.1",
+          "@tybys/wasm-util": "^0.10.1",
+        },
+      },
+      "sha512-p64ah1M1ld8xjWv3qbvFwHiFVWrq1yFvV4f7w+mzaqiR4IlSgkqhcRdHwsGgomwzBH51sRY4NEowLxnaBjcW/A==",
+    ],
+
+    "@oxc-project/types": [
+      "@oxc-project/types@0.114.0",
+      "",
+      {},
+      "sha512-//nBfbzHQHvJs8oFIjv6coZ6uxQ4alLfiPe6D5vit6c4pmxATHHlVwgB1k+Hv4yoAMyncdxgRBF5K4BYWUCzvA==",
+    ],
+
+    "@quansync/fs": [
+      "@quansync/fs@1.0.0",
+      "",
+      { "dependencies": { "quansync": "^1.0.0" } },
+      "sha512-4TJ3DFtlf1L5LDMaM6CanJ/0lckGNtJcMjQ1NAV6zDmA0tEHKZtxNKin8EgPaVX1YzljbxckyT2tJrpQKAtngQ==",
+    ],
+
+    "@rolldown/binding-android-arm64": [
+      "@rolldown/binding-android-arm64@1.0.0-rc.5",
+      "",
+      { "os": "android", "cpu": "arm64" },
+      "sha512-zCEmUrt1bggwgBgeKLxNj217J1OrChrp3jJt24VK9jAharSTeVaHODNL+LpcQVhRz+FktYWfT9cjo5oZ99ZLpg==",
+    ],
+
+    "@rolldown/binding-darwin-arm64": [
+      "@rolldown/binding-darwin-arm64@1.0.0-rc.5",
+      "",
+      { "os": "darwin", "cpu": "arm64" },
+      "sha512-ZP9xb9lPAex36pvkNWCjSEJW/Gfdm9I3ssiqOFLmpZ/vosPXgpoGxCmh+dX1Qs+/bWQE6toNFXWWL8vYoKoK9Q==",
+    ],
+
+    "@rolldown/binding-darwin-x64": [
+      "@rolldown/binding-darwin-x64@1.0.0-rc.5",
+      "",
+      { "os": "darwin", "cpu": "x64" },
+      "sha512-7IdrPunf6dp9mywMgTOKMMGDnMHQ6+h5gRl6LW8rhD8WK2kXX0IwzcM5Zc0B5J7xQs8QWOlKjv8BJsU/1CD3pg==",
+    ],
+
+    "@rolldown/binding-freebsd-x64": [
+      "@rolldown/binding-freebsd-x64@1.0.0-rc.5",
+      "",
+      { "os": "freebsd", "cpu": "x64" },
+      "sha512-o/JCk+dL0IN68EBhZ4DqfsfvxPfMeoM6cJtxORC1YYoxGHZyth2Kb2maXDb4oddw2wu8iIbnYXYPEzBtAF5CAg==",
+    ],
+
+    "@rolldown/binding-linux-arm-gnueabihf": [
+      "@rolldown/binding-linux-arm-gnueabihf@1.0.0-rc.5",
+      "",
+      { "os": "linux", "cpu": "arm" },
+      "sha512-IIBwTtA6VwxQLcEgq2mfrUgam7VvPZjhd/jxmeS1npM+edWsrrpRLHUdze+sk4rhb8/xpP3flemgcZXXUW6ukw==",
+    ],
+
+    "@rolldown/binding-linux-arm64-gnu": [
+      "@rolldown/binding-linux-arm64-gnu@1.0.0-rc.5",
+      "",
+      { "os": "linux", "cpu": "arm64" },
+      "sha512-KSol1De1spMZL+Xg7K5IBWXIvRWv7+pveaxFWXpezezAG7CS6ojzRjtCGCiLxQricutTAi/LkNWKMsd2wNhMKQ==",
+    ],
+
+    "@rolldown/binding-linux-arm64-musl": [
+      "@rolldown/binding-linux-arm64-musl@1.0.0-rc.5",
+      "",
+      { "os": "linux", "cpu": "arm64" },
+      "sha512-WFljyDkxtXRlWxMjxeegf7xMYXxUr8u7JdXlOEWKYgDqEgxUnSEsVDxBiNWQ1D5kQKwf8Wo4sVKEYPRhCdsjwA==",
+    ],
+
+    "@rolldown/binding-linux-x64-gnu": [
+      "@rolldown/binding-linux-x64-gnu@1.0.0-rc.5",
+      "",
+      { "os": "linux", "cpu": "x64" },
+      "sha512-CUlplTujmbDWp2gamvrqVKi2Or8lmngXT1WxsizJfts7JrvfGhZObciaY/+CbdbS9qNnskvwMZNEhTPrn7b+WA==",
+    ],
+
+    "@rolldown/binding-linux-x64-musl": [
+      "@rolldown/binding-linux-x64-musl@1.0.0-rc.5",
+      "",
+      { "os": "linux", "cpu": "x64" },
+      "sha512-wdf7g9NbVZCeAo2iGhsjJb7I8ZFfs6X8bumfrWg82VK+8P6AlLXwk48a1ASiJQDTS7Svq2xVzZg3sGO2aXpHRA==",
+    ],
+
+    "@rolldown/binding-openharmony-arm64": [
+      "@rolldown/binding-openharmony-arm64@1.0.0-rc.5",
+      "",
+      { "os": "none", "cpu": "arm64" },
+      "sha512-0CWY7ubu12nhzz+tkpHjoG3IRSTlWYe0wrfJRf4qqjqQSGtAYgoL9kwzdvlhaFdZ5ffVeyYw9qLsChcjUMEloQ==",
+    ],
+
+    "@rolldown/binding-wasm32-wasi": [
+      "@rolldown/binding-wasm32-wasi@1.0.0-rc.5",
+      "",
+      { "dependencies": { "@napi-rs/wasm-runtime": "^1.1.1" }, "cpu": "none" },
+      "sha512-LztXnGzv6t2u830mnZrFLRVqT/DPJ9DL4ZTz/y93rqUVkeHjMMYIYaFj+BUthiYxbVH9dH0SZYufETspKY/NhA==",
+    ],
+
+    "@rolldown/binding-win32-arm64-msvc": [
+      "@rolldown/binding-win32-arm64-msvc@1.0.0-rc.5",
+      "",
+      { "os": "win32", "cpu": "arm64" },
+      "sha512-jUct1XVeGtyjqJXEAfvdFa8xoigYZ2rge7nYEm70ppQxpfH9ze2fbIrpHmP2tNM2vL/F6Dd0CpXhpjPbC6bSxQ==",
+    ],
+
+    "@rolldown/binding-win32-x64-msvc": [
+      "@rolldown/binding-win32-x64-msvc@1.0.0-rc.5",
+      "",
+      { "os": "win32", "cpu": "x64" },
+      "sha512-VQ8F9ld5gw29epjnVGdrx8ugiLTe8BMqmhDYy7nGbdeDo4HAt4bgdZvLbViEhg7DZyHLpiEUlO5/jPSUrIuxRQ==",
+    ],
+
+    "@rolldown/pluginutils": [
+      "@rolldown/pluginutils@1.0.0-rc.5",
+      "",
+      {},
+      "sha512-RxlLX/DPoarZ9PtxVrQgZhPoor987YtKQqCo5zkjX+0S0yLJ7Vv515Wk6+xtTL67VONKJKxETWZwuZjss2idYw==",
+    ],
+
+    "@tybys/wasm-util": [
+      "@tybys/wasm-util@0.10.1",
+      "",
+      { "dependencies": { "tslib": "^2.4.0" } },
+      "sha512-9tTaPJLSiejZKx+Bmog4uSubteqTvFrVrURwkmHixBo0G4seD0zUxp98E1DzUBJxLQ3NPwXrGKDiVjwx/DpPsg==",
+    ],
+
+    "@types/bun": [
+      "@types/bun@1.3.9",
+      "",
+      { "dependencies": { "bun-types": "1.3.9" } },
+      "sha512-KQ571yULOdWJiMH+RIWIOZ7B2RXQGpL1YQrBtLIV3FqDcCu6FsbFUBwhdKUlCKUpS3PJDsHlJ1QKlpxoVR+xtw==",
+    ],
+
+    "@types/node": [
+      "@types/node@25.3.0",
+      "",
+      { "dependencies": { "undici-types": "~7.18.0" } },
+      "sha512-4K3bqJpXpqfg2XKGK9bpDTc6xO/xoUP/RBWS7AtRMug6zZFaRekiLzjVtAoZMquxoAbzBvy5nxQ7veS5eYzf8A==",
+    ],
+
+    "@types/stopword": [
+      "@types/stopword@2.0.3",
+      "",
+      {},
+      "sha512-hioMj0lOvISM+EDevf7ijG8EMbU+J3pj4SstCyfQC1t39uPYpAe7beSfBdU6c1d9jeECTQQtR3UJWtVoUO8Weg==",
+    ],
+
+    "@typescript/native-preview": [
+      "@typescript/native-preview@7.0.0-dev.20260222.1",
+      "",
+      {
+        "optionalDependencies": {
+          "@typescript/native-preview-darwin-arm64": "7.0.0-dev.20260222.1",
+          "@typescript/native-preview-darwin-x64": "7.0.0-dev.20260222.1",
+          "@typescript/native-preview-linux-arm": "7.0.0-dev.20260222.1",
+          "@typescript/native-preview-linux-arm64": "7.0.0-dev.20260222.1",
+          "@typescript/native-preview-linux-x64": "7.0.0-dev.20260222.1",
+          "@typescript/native-preview-win32-arm64": "7.0.0-dev.20260222.1",
+          "@typescript/native-preview-win32-x64": "7.0.0-dev.20260222.1",
+        },
+        "bin": { "tsgo": "bin/tsgo.js" },
+      },
+      "sha512-Uxon0iNhNqH/HkWvKmTmr7d5TJp6yomoyFHNpLIEghy91/DNWEtKMuLjNDYPFcoNxWpuJW9vuWTWeu3mcqT94Q==",
+    ],
+
+    "@typescript/native-preview-darwin-arm64": [
+      "@typescript/native-preview-darwin-arm64@7.0.0-dev.20260222.1",
+      "",
+      { "os": "darwin", "cpu": "arm64" },
+      "sha512-aXfK/s3QlbzXvZoFQ07KJDNx86q61nCITSreqLytnqjhjsXUUuMACsxjy/YsReLG2bdii+mHTA2WB2IB0LKKGA==",
+    ],
+
+    "@typescript/native-preview-darwin-x64": [
+      "@typescript/native-preview-darwin-x64@7.0.0-dev.20260222.1",
+      "",
+      { "os": "darwin", "cpu": "x64" },
+      "sha512-+bHnCeONX47pmVXTt6kuwxiLayDVqkLtshjqpqthXMWFFGk+1K/5ASbFEb2FumSABgB9hQ/xqkjj5QHUgGmbPg==",
+    ],
+
+    "@typescript/native-preview-linux-arm": [
+      "@typescript/native-preview-linux-arm@7.0.0-dev.20260222.1",
+      "",
+      { "os": "linux", "cpu": "arm" },
+      "sha512-bavfJlI3JNH2F/7BX0drZ4JCSjLsCc2Dy5e2s6pc2wuLIzJ6hIjFaXIeB9TDbVYJE+MlLf6rtQF9nP9iSsgk9g==",
+    ],
+
+    "@typescript/native-preview-linux-arm64": [
+      "@typescript/native-preview-linux-arm64@7.0.0-dev.20260222.1",
+      "",
+      { "os": "linux", "cpu": "arm64" },
+      "sha512-Usm9oJzLPqK7Z7echSSaHnmTXhr3knLXycoyVZwRrmWC33aX2efZb+XrdaV/SMhdYjYHCZ6mE60qcK4nEaXdng==",
+    ],
+
+    "@typescript/native-preview-linux-x64": [
+      "@typescript/native-preview-linux-x64@7.0.0-dev.20260222.1",
+      "",
+      { "os": "linux", "cpu": "x64" },
+      "sha512-JaOwNBJ2nA0C/MBfMXilrVNv+hUpIzs7JtpSgpOsXa3Hq7BL2rnoO6WMuCo8IHz7v8+Lr+MPJufXVEHfrOtf5A==",
+    ],
+
+    "@typescript/native-preview-win32-arm64": [
+      "@typescript/native-preview-win32-arm64@7.0.0-dev.20260222.1",
+      "",
+      { "os": "win32", "cpu": "arm64" },
+      "sha512-Mngr3qdeO7Ey3DtsHe4oqIghXYcjOr9pVQtKXbijfT0slRtVPeF1TmEb/eH+Z+LsY1SOW8c/Cig1G4NDXZnghw==",
+    ],
+
+    "@typescript/native-preview-win32-x64": [
+      "@typescript/native-preview-win32-x64@7.0.0-dev.20260222.1",
+      "",
+      { "os": "win32", "cpu": "x64" },
+      "sha512-8Gps/FPcQiyoHeDhRY3RXhJSJwQQuUIP5lepYO3+2xvCPPeeNBoOueiLoGKxno4CYbS4O2fPdVmymboX0ApjZA==",
+    ],
+
+    "ansis": [
+      "ansis@4.2.0",
+      "",
+      {},
+      "sha512-HqZ5rWlFjGiV0tDm3UxxgNRqsOTniqoKZu0pIAfh7TZQMGuZK+hH0drySty0si0QXj1ieop4+SkSfPZBPPkHig==",
+    ],
+
+    "ast-kit": [
+      "ast-kit@2.2.0",
+      "",
+      { "dependencies": { "@babel/parser": "^7.28.5", "pathe": "^2.0.3" } },
+      "sha512-m1Q/RaVOnTp9JxPX+F+Zn7IcLYMzM8kZofDImfsKZd8MbR+ikdOzTeztStWqfrqIxZnYWryyI9ePm3NGjnZgGw==",
+    ],
+
+    "birpc": [
+      "birpc@2.9.0",
+      "",
+      {},
+      "sha512-KrayHS5pBi69Xi9JmvoqrIgYGDkD6mcSe/i6YKi3w5kekCLzrX4+nawcXqrj2tIp50Kw/mT/s3p+GVK0A0sKxw==",
+    ],
+
+    "bun-types": [
+      "bun-types@1.3.9",
+      "",
+      { "dependencies": { "@types/node": "*" } },
+      "sha512-+UBWWOakIP4Tswh0Bt0QD0alpTY8cb5hvgiYeWCMet9YukHbzuruIEeXC2D7nMJPB12kbh8C7XJykSexEqGKJg==",
+    ],
+
+    "cac": [
+      "cac@6.7.14",
+      "",
+      {},
+      "sha512-b6Ilus+c3RrdDk+JhLKUAQfzzgLEPy6wcXqS7f/xe1EETvsDP6GORG7SFuOs6cID5YkqchW/LXZbX5bc8j7ZcQ==",
+    ],
+
+    "chokidar": [
+      "chokidar@4.0.3",
+      "",
+      { "dependencies": { "readdirp": "^4.0.1" } },
+      "sha512-Qgzu8kfBvo+cA4962jnP1KkS6Dop5NS6g7R5LFYJr4b8Ub94PPQXUksCw9PvXoeXPRRddRNC5C1JQUR2SMGtnA==",
+    ],
+
+    "compromise": [
+      "compromise@14.14.5",
+      "",
+      {
+        "dependencies": {
+          "efrt": "2.7.0",
+          "grad-school": "0.0.5",
+          "suffix-thumb": "5.0.2",
+        },
+      },
+      "sha512-9qWxpOWo4crzvbdxAYDTwO6z0WljXwi6mL7CqCjAXKn7QtFijmSj7fCyAqGWldCVT2zNboMvg4kNL06drMg2Vw==",
+    ],
+
+    "debug": [
+      "debug@4.4.3",
+      "",
+      { "dependencies": { "ms": "^2.1.3" } },
+      "sha512-RGwwWnwQvkVfavKVt22FGLw+xYSdzARwm0ru6DhTVA3umU5hZc28V3kO4stgYryrTlLpuvgI9GiijltAjNbcqA==",
+    ],
+
+    "defu": [
+      "defu@6.1.4",
+      "",
+      {},
+      "sha512-mEQCMmwJu317oSz8CwdIOdwf3xMif1ttiM8LTufzc3g6kR+9Pe236twL8j3IYT1F7GfRgGcW6MWxzZjLIkuHIg==",
+    ],
+
+    "diff": [
+      "diff@8.0.3",
+      "",
+      {},
+      "sha512-qejHi7bcSD4hQAZE0tNAawRK1ZtafHDmMTMkrrIGgSLl7hTnQHmKCeB45xAcbfTqK2zowkM3j3bHt/4b/ARbYQ==",
+    ],
+
+    "dts-resolver": [
+      "dts-resolver@2.1.3",
+      "",
+      {
+        "peerDependencies": { "oxc-resolver": ">=11.0.0" },
+        "optionalPeers": ["oxc-resolver"],
+      },
+      "sha512-bihc7jPC90VrosXNzK0LTE2cuLP6jr0Ro8jk+kMugHReJVLIpHz/xadeq3MhuwyO4TD4OA3L1Q8pBBFRc08Tsw==",
+    ],
+
+    "efrt": [
+      "efrt@2.7.0",
+      "",
+      {},
+      "sha512-/RInbCy1d4P6Zdfa+TMVsf/ufZVotat5hCw3QXmWtjU+3pFEOvOQ7ibo3aIxyCJw2leIeAMjmPj+1SLJiCpdrQ==",
+    ],
+
+    "empathic": [
+      "empathic@2.0.0",
+      "",
+      {},
+      "sha512-i6UzDscO/XfAcNYD75CfICkmfLedpyPDdozrLMmQc5ORaQcdMoc21OnlEylMIqI7U8eniKrPMxxtj8k0vhmJhA==",
+    ],
+
+    "fdir": [
+      "fdir@6.5.0",
+      "",
+      { "peerDependencies": { "picomatch": "^3 || ^4" } },
+      "sha512-tIbYtZbucOs0BRGqPJkshJUYdL+SDH7dVM8gjy+ERp3WAUjLEFJE+02kanyHtwjWOnwrKYBiwAmM0p4kLJAnXg==",
+    ],
+
+    "get-tsconfig": [
+      "get-tsconfig@4.13.6",
+      "",
+      { "dependencies": { "resolve-pkg-maps": "^1.0.0" } },
+      "sha512-shZT/QMiSHc/YBLxxOkMtgSid5HFoauqCE3/exfsEcwg1WkeqjG+V40yBbBrsD+jW2HDXcs28xOfcbm2jI8Ddw==",
+    ],
+
+    "grad-school": [
+      "grad-school@0.0.5",
+      "",
+      {},
+      "sha512-rXunEHF9M9EkMydTBux7+IryYXEZinRk6g8OBOGDBzo/qWJjhTxy86i5q7lQYpCLHN8Sqv1XX3OIOc7ka2gtvQ==",
+    ],
+
+    "hookable": [
+      "hookable@5.5.3",
+      "",
+      {},
+      "sha512-Yc+BQe8SvoXH1643Qez1zqLRmbA5rCL+sSmk6TVos0LWVfNIB7PGncdlId77WzLGSIB5KaWgTaNTs2lNVEI6VQ==",
+    ],
+
+    "jiti": [
+      "jiti@2.6.1",
+      "",
+      { "bin": { "jiti": "lib/jiti-cli.mjs" } },
+      "sha512-ekilCSN1jwRvIbgeg/57YFh8qQDNbwDb9xT/qu2DAHbFFZUicIl4ygVaAvzveMhMVr3LnpSKTNnwt8PoOfmKhQ==",
+    ],
+
+    "jsesc": [
+      "jsesc@3.1.0",
+      "",
+      { "bin": { "jsesc": "bin/jsesc" } },
+      "sha512-/sM3dO2FOzXjKQhJuo0Q173wf2KOo8t4I8vHy6lF9poUp7bKT0/NHE8fPX23PwfhnykfqnC2xRxOnVw5XuGIaA==",
+    ],
+
+    "ms": [
+      "ms@2.1.3",
+      "",
+      {},
+      "sha512-6FlzubTLZG3J2a/NVCAleEhjzq5oxgHyaCU9yYXvcLsvoVaHJq/s5xXI6/XXP6tz7R9xAOtHnSO/tXtF3WRTlA==",
+    ],
+
+    "pathe": [
+      "pathe@2.0.3",
+      "",
+      {},
+      "sha512-WUjGcAqP1gQacoQe+OBJsFA7Ld4DyXuUIjZ5cc75cLHvJ7dtNsTugphxIADwspS+AraAUePCKrSVtPLFj/F88w==",
+    ],
+
+    "picomatch": [
+      "picomatch@4.0.3",
+      "",
+      {},
+      "sha512-5gTmgEY/sqK6gFXLIsQNH19lWb4ebPDLA4SdLP7dsWkIXHWlG66oPuVvXSGFPppYZz8ZDZq0dYYrbHfBCVUb1Q==",
+    ],
+
+    "quansync": [
+      "quansync@1.0.0",
+      "",
+      {},
+      "sha512-5xZacEEufv3HSTPQuchrvV6soaiACMFnq1H8wkVioctoH3TRha9Sz66lOxRwPK/qZj7HPiSveih9yAyh98gvqA==",
+    ],
+
+    "readdirp": [
+      "readdirp@4.1.2",
+      "",
+      {},
+      "sha512-GDhwkLfywWL2s6vEjyhri+eXmfH6j1L7JE27WhqLeYzoh/A3DBaYGEj2H/HFZCn/kMfim73FXxEJTw06WtxQwg==",
+    ],
+
+    "resolve-pkg-maps": [
+      "resolve-pkg-maps@1.0.0",
+      "",
+      {},
+      "sha512-seS2Tj26TBVOC2NIc2rOe2y2ZO7efxITtLZcGSOnHHNOQ7CkiUBfw0Iw2ck6xkIhPwLhKNLS8BO+hEpngQlqzw==",
+    ],
+
+    "rolldown": [
+      "rolldown@1.0.0-rc.5",
+      "",
+      {
+        "dependencies": {
+          "@oxc-project/types": "=0.114.0",
+          "@rolldown/pluginutils": "1.0.0-rc.5",
+        },
+        "optionalDependencies": {
+          "@rolldown/binding-android-arm64": "1.0.0-rc.5",
+          "@rolldown/binding-darwin-arm64": "1.0.0-rc.5",
+          "@rolldown/binding-darwin-x64": "1.0.0-rc.5",
+          "@rolldown/binding-freebsd-x64": "1.0.0-rc.5",
+          "@rolldown/binding-linux-arm-gnueabihf": "1.0.0-rc.5",
+          "@rolldown/binding-linux-arm64-gnu": "1.0.0-rc.5",
+          "@rolldown/binding-linux-arm64-musl": "1.0.0-rc.5",
+          "@rolldown/binding-linux-x64-gnu": "1.0.0-rc.5",
+          "@rolldown/binding-linux-x64-musl": "1.0.0-rc.5",
+          "@rolldown/binding-openharmony-arm64": "1.0.0-rc.5",
+          "@rolldown/binding-wasm32-wasi": "1.0.0-rc.5",
+          "@rolldown/binding-win32-arm64-msvc": "1.0.0-rc.5",
+          "@rolldown/binding-win32-x64-msvc": "1.0.0-rc.5",
+        },
+        "bin": { "rolldown": "bin/cli.mjs" },
+      },
+      "sha512-0AdalTs6hNTioaCYIkAa7+xsmHBfU5hCNclZnM/lp7lGGDuUOb6N4BVNtwiomybbencDjq/waKjTImqiGCs5sw==",
+    ],
+
+    "rolldown-plugin-dts": [
+      "rolldown-plugin-dts@0.13.14",
+      "",
+      {
+        "dependencies": {
+          "@babel/generator": "^7.28.0",
+          "@babel/parser": "^7.28.0",
+          "@babel/types": "^7.28.1",
+          "ast-kit": "^2.1.1",
+          "birpc": "^2.5.0",
+          "debug": "^4.4.1",
+          "dts-resolver": "^2.1.1",
+          "get-tsconfig": "^4.10.1",
+        },
+        "peerDependencies": {
+          "@typescript/native-preview": ">=7.0.0-dev.20250601.1",
+          "rolldown": "^1.0.0-beta.9",
+          "typescript": "^5.0.0",
+          "vue-tsc": "^2.2.0 || ^3.0.0",
+        },
+        "optionalPeers": [
+          "@typescript/native-preview",
+          "typescript",
+          "vue-tsc",
+        ],
+      },
+      "sha512-wjNhHZz9dlN6PTIXyizB6u/mAg1wEFMW9yw7imEVe3CxHSRnNHVyycIX0yDEOVJfDNISLPbkCIPEpFpizy5+PQ==",
+    ],
+
+    "semver": [
+      "semver@7.7.4",
+      "",
+      { "bin": { "semver": "bin/semver.js" } },
+      "sha512-vFKC2IEtQnVhpT78h1Yp8wzwrf8CM+MzKMHGJZfBtzhZNycRFnXsHk6E5TxIkkMsgNS7mdX3AGB7x2QM2di4lA==",
+    ],
+
+    "stopword": [
+      "stopword@3.1.5",
+      "",
+      {},
+      "sha512-OgLYGVFCNa430WOrj9tYZhQge5yg6vd6JsKredveAqEhdLVQkfrpnQIGjx0L9lLqzL4Kq4J8yNTcfQR/MpBwhg==",
+    ],
+
+    "suffix-thumb": [
+      "suffix-thumb@5.0.2",
+      "",
+      {},
+      "sha512-I5PWXAFKx3FYnI9a+dQMWNqTxoRt6vdBdb0O+BJ1sxXCWtSoQCusc13E58f+9p4MYx/qCnEMkD5jac6K2j3dgA==",
+    ],
+
+    "tinyexec": [
+      "tinyexec@1.0.2",
+      "",
+      {},
+      "sha512-W/KYk+NFhkmsYpuHq5JykngiOCnxeVL8v8dFnqxSD8qEEdRfXk1SDM6JzNqcERbcGYj9tMrDQBYV9cjgnunFIg==",
+    ],
+
+    "tinyglobby": [
+      "tinyglobby@0.2.15",
+      "",
+      { "dependencies": { "fdir": "^6.5.0", "picomatch": "^4.0.3" } },
+      "sha512-j2Zq4NyQYG5XMST4cbs02Ak8iJUdxRM0XI5QyxXuZOzKOINmWurp3smXu3y5wDcJrptwpSjgXHzIQxR0omXljQ==",
+    ],
+
+    "tsdown": [
+      "tsdown@0.12.9",
+      "",
+      {
+        "dependencies": {
+          "ansis": "^4.1.0",
+          "cac": "^6.7.14",
+          "chokidar": "^4.0.3",
+          "debug": "^4.4.1",
+          "diff": "^8.0.2",
+          "empathic": "^2.0.0",
+          "hookable": "^5.5.3",
+          "rolldown": "^1.0.0-beta.19",
+          "rolldown-plugin-dts": "^0.13.12",
+          "semver": "^7.7.2",
+          "tinyexec": "^1.0.1",
+          "tinyglobby": "^0.2.14",
+          "unconfig": "^7.3.2",
+        },
+        "peerDependencies": {
+          "@arethetypeswrong/core": "^0.18.1",
+          "publint": "^0.3.0",
+          "typescript": "^5.0.0",
+          "unplugin-lightningcss": "^0.4.0",
+          "unplugin-unused": "^0.5.0",
+        },
+        "optionalPeers": [
+          "@arethetypeswrong/core",
+          "publint",
+          "typescript",
+          "unplugin-lightningcss",
+          "unplugin-unused",
+        ],
+        "bin": { "tsdown": "dist/run.mjs" },
+      },
+      "sha512-MfrXm9PIlT3saovtWKf/gCJJ/NQCdE0SiREkdNC+9Qy6UHhdeDPxnkFaBD7xttVUmgp0yUHtGirpoLB+OVLuLA==",
+    ],
+
+    "tslib": [
+      "tslib@2.8.1",
+      "",
+      {},
+      "sha512-oJFu94HQb+KVduSUQL7wnpmqnfmLsOA/nAh6b6EH0wCEoK0/mPeXU6c3wKDV83MkOuHPRHtSXKKU99IBazS/2w==",
+    ],
+
+    "typescript": [
+      "typescript@5.9.3",
+      "",
+      { "bin": { "tsc": "bin/tsc", "tsserver": "bin/tsserver" } },
+      "sha512-jl1vZzPDinLr9eUt3J/t7V6FgNEw9QjvBPdysz9KfQDD41fQrC2Y4vKQdiaUpFT4bXlb1RHhLpp8wtm6M5TgSw==",
+    ],
+
+    "unconfig": [
+      "unconfig@7.5.0",
+      "",
+      {
+        "dependencies": {
+          "@quansync/fs": "^1.0.0",
+          "defu": "^6.1.4",
+          "jiti": "^2.6.1",
+          "quansync": "^1.0.0",
+          "unconfig-core": "7.5.0",
+        },
+      },
+      "sha512-oi8Qy2JV4D3UQ0PsopR28CzdQ3S/5A1zwsUwp/rosSbfhJ5z7b90bIyTwi/F7hCLD4SGcZVjDzd4XoUQcEanvA==",
+    ],
+
+    "unconfig-core": [
+      "unconfig-core@7.5.0",
+      "",
+      { "dependencies": { "@quansync/fs": "^1.0.0", "quansync": "^1.0.0" } },
+      "sha512-Su3FauozOGP44ZmKdHy2oE6LPjk51M/TRRjHv2HNCWiDvfvCoxC2lno6jevMA91MYAdCdwP05QnWdWpSbncX/w==",
+    ],
+
+    "undici-types": [
+      "undici-types@7.18.2",
+      "",
+      {},
+      "sha512-AsuCzffGHJybSaRrmr5eHr81mwJU3kjw6M+uprWvCXiNeN9SOGwQ3Jn8jb8m3Z6izVgknn1R0FTCEAP2QrLY/w==",
+    ],
+  },
+}

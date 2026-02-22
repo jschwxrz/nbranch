@@ -1,0 +1,60 @@
+{
+	"name": "nbranch",
+	"version": "0.1.0",
+	"description": "Generate meaningful git branch names from task descriptions using NLP",
+	"main": "./dist/index.js",
+	"module": "./dist/index.mjs",
+	"types": "./dist/index.d.ts",
+	"exports": {
+		".": {
+			"types": "./dist/index.d.ts",
+			"import": "./dist/index.mjs",
+			"require": "./dist/index.js"
+		}
+	},
+	"files": [
+		"dist"
+	],
+	"scripts": {
+		"dev": "bun run --watch src/index.ts",
+		"build": "tsdown && tsc --emitDeclarationOnly --declaration --outDir dist",
+		"type-check": "tsc --noEmit",
+		"test": "bun test",
+		"check": "biome check --write",
+		"prepublishOnly": "bun run build"
+	},
+	"keywords": [
+		"git",
+		"branch",
+		"branch-name",
+		"worktree",
+		"name",
+		"generator",
+		"nlp"
+	],
+	"author": "Jona Schwarz (https://github.com/jschwxrz)",
+	"license": "MIT",
+	"repository": {
+		"type": "git",
+		"url": "https://github.com/jschwxrz/nbranch.git"
+	},
+	"homepage": "https://github.com/jschwxrz/nbranch#readme",
+	"bugs": {
+		"url": "https://github.com/jschwxrz/nbranch/issues"
+	},
+	"engines": {
+		"node": ">=18"
+	},
+	"dependencies": {
+		"@types/stopword": "^2.0.3",
+		"compromise": "^14.14.5",
+		"stopword": "^3.1.5"
+	},
+	"devDependencies": {
+		"@biomejs/biome": "^2.4.4",
+		"@types/bun": "^1.3.9",
+		"@typescript/native-preview": "^7.0.0-dev",
+		"tsdown": "^0.12.5",
+		"typescript": "^5.9.3"
+	}
+}
