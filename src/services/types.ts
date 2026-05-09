@@ -1,5 +1,6 @@
 export interface PreprocessResult {
 	summary: string;
+	explicitType?: string;
 	issueNumber?: string;
 }
 

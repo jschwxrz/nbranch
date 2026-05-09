@@ -58,6 +58,22 @@ describe("generateBranchName", () => {
 		expect(result).toMatch(/^fix-/);
 	});
 
+	it("does not duplicate conventional commit type in dash-separated names", () => {
+		const result = generateBranchName("feat: open file links in task editor", {
+			separator: "-",
+			addRandomSuffix: false,
+		});
+		expect(result).toBe("feat-open-file-links-editor");
+	});
+
+	it("uses explicit conventional commit type instead of inferred type", () => {
+		const result = generateBranchName("docs: update README", {
+			separator: "-",
+			addRandomSuffix: false,
+		});
+		expect(result).toBe("docs-readme");
+	});
+
 	it("returns feat/unknown for empty input", () => {
 		const result = generateBranchName("", { addRandomSuffix: false });
 		expect(result).toBe("feat/unknown");

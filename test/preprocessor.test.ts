@@ -30,6 +30,32 @@ describe("preprocess", () => {
 				"Mobile responsive layout broken on product pages",
 			);
 		});
+
+		it("extracts conventional commit type and strips it from summary", () => {
+			const result = preprocess("feat: open file links in task editor");
+			expect(result.summary).toBe("open file links in task editor");
+			expect(result.explicitType).toBe("feat");
+		});
+
+		it("preserves conventional commit scope as summary context", () => {
+			const result = preprocess("fix(terminal): prevent stale font rendering");
+			expect(result.summary).toBe("terminal prevent stale font rendering");
+			expect(result.explicitType).toBe("fix");
+		});
+
+		it("normalizes multiline conventional commit subjects", () => {
+			const result = preprocess(
+				"feat: instant PR detection when created via\nCLI",
+			);
+			expect(result.summary).toBe("instant PR detection when created via CLI");
+			expect(result.explicitType).toBe("feat");
+		});
+
+		it("ignores unsupported prefix-like titles", () => {
+			const result = preprocess("wip: automations");
+			expect(result.summary).toBe("wip: automations");
+			expect(result.explicitType).toBeUndefined();
+		});
 	});
 
 	describe("noise truncation", () => {

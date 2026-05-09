@@ -34,10 +34,11 @@ export class BranchNameGenerator {
 			};
 		}
 
-		const { summary, issueNumber } = preprocess(trimmed);
-		const { type, keywords } = analyze(summary, {
+		const { summary, explicitType, issueNumber } = preprocess(trimmed);
+		const { type: inferredType, keywords } = analyze(summary, {
 			maxKeywords: this.options.maxKeywords,
 		});
+		const type = explicitType ?? inferredType;
 
 		const formatOptions: FormatOptions = {
 			maxLength: this.options.maxLength,

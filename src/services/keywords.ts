@@ -165,6 +165,22 @@ export const STRONG_VERBS: Set<string> = new Set([
 	"document",
 ]);
 
+// ── Conventional commit types ───────────────────────────────────────────────
+
+export const CONVENTIONAL_COMMIT_TYPES: Set<string> = new Set([
+	"build",
+	"chore",
+	"ci",
+	"docs",
+	"feat",
+	"fix",
+	"perf",
+	"refactor",
+	"revert",
+	"style",
+	"test",
+]);
+
 // ── Type-only words (used for type detection but filtered from keywords) ────
 
 export const TYPE_ONLY_WORDS: Set<string> = new Set([

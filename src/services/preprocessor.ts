@@ -1,3 +1,4 @@
+import { CONVENTIONAL_COMMIT_TYPES } from "./keywords";
 import type { PreprocessResult } from "./types";
 
 const NOISE_PATTERNS = [
@@ -57,6 +58,67 @@ function tryStructuredTitle(input: string): string | null {
 	}
 
 	return null;
+}
+
+function cleanScope(scope: string): string {
+	return scope
+		.replace(/[^a-z0-9]+/gi, " ")
+		.replace(/\s+/g, " ")
+		.trim();
+}
+
+function cleanSubject(subject: string): string {
+	return subject.replace(/\s+/g, " ").trim();
+}
+
+function conventionalResult(
+	type: string | undefined,
+	scope: string | undefined,
+	subject: string | undefined,
+): { summary: string; type: string } | null {
+	const normalizedType = type?.toLowerCase();
+	const normalizedSubject = subject ? cleanSubject(subject) : "";
+
+	if (
+		!normalizedType ||
+		!normalizedSubject ||
+		!CONVENTIONAL_COMMIT_TYPES.has(normalizedType)
+	) {
+		return null;
+	}
+
+	return {
+		summary: [scope ? cleanScope(scope) : "", normalizedSubject]
+			.filter(Boolean)
+			.join(" "),
+		type: normalizedType,
+	};
+}
+
+function tryConventionalCommitTitle(
+	input: string,
+): { summary: string; type: string } | null {
+	const strict = input.match(
+		/^\s*\(?([a-z][a-z0-9-]*)(?:\(([^)]*)\))?(!)?\)?\s*:\s*([\s\S]+?)\s*$/i,
+	);
+	if (strict) {
+		return conventionalResult(strict[1], strict[2], strict[4]);
+	}
+
+	return null;
+}
+
+function buildResult(summary: string, issueNumber?: string): PreprocessResult {
+	const conventional = tryConventionalCommitTitle(summary);
+	if (conventional) {
+		return {
+			summary: conventional.summary,
+			explicitType: conventional.type,
+			issueNumber,
+		};
+	}
+
+	return { summary, issueNumber };
 }
 
 function tryTruncateNoise(input: string): string | null {
@@ -125,14 +187,14 @@ export function preprocess(input: string): PreprocessResult {
 
 	const structured = tryStructuredTitle(trimmed);
 	if (structured) {
-		return { summary: structured, issueNumber };
+		return buildResult(structured, issueNumber);
 	}
 
 	const truncated = tryTruncateNoise(trimmed);
 	if (truncated) {
-		return { summary: truncated, issueNumber };
+		return buildResult(truncated, issueNumber);
 	}
 
 	const fallback = firstSentenceFallback(trimmed);
-	return { summary: fallback, issueNumber };
+	return buildResult(fallback, issueNumber);
 }
