@@ -1,6 +1,6 @@
 {
 	"name": "nbranch",
-	"version": "0.1.0",
+	"version": "0.1.1",
 	"description": "Generate meaningful git branch names from task descriptions using NLP",
 	"main": "./dist/index.js",
 	"module": "./dist/index.mjs",
