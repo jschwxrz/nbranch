@@ -43,12 +43,42 @@ describe("preprocess", () => {
 			expect(result.explicitType).toBe("fix");
 		});
 
+		it("extracts conventional commit type with loose colon spacing", () => {
+			const result = preprocess("feat : add terminal font size setting");
+			expect(result.summary).toBe("add terminal font size setting");
+			expect(result.explicitType).toBe("feat");
+		});
+
+		it("extracts loose slash-delimited conventional type", () => {
+			const result = preprocess("Feat/manual rr calibration");
+			expect(result.summary).toBe("manual rr calibration");
+			expect(result.explicitType).toBe("feat");
+		});
+
+		it("extracts loose slash-delimited scoped conventional type", () => {
+			const result = preprocess("feat(app-store)/added dzylo to the app store");
+			expect(result.summary).toBe("app store added dzylo to the app store");
+			expect(result.explicitType).toBe("feat");
+		});
+
 		it("normalizes multiline conventional commit subjects", () => {
 			const result = preprocess(
 				"feat: instant PR detection when created via\nCLI",
 			);
 			expect(result.summary).toBe("instant PR detection when created via CLI");
 			expect(result.explicitType).toBe("feat");
+		});
+
+		it("strips repeated type from conventional commit subject", () => {
+			const result = preprocess("fix: fix-proxy-route-order");
+			expect(result.summary).toBe("proxy-route-order");
+			expect(result.explicitType).toBe("fix");
+		});
+
+		it("does not strip repeated type embedded in a subject word", () => {
+			const result = preprocess("fix: fixture loading");
+			expect(result.summary).toBe("fixture loading");
+			expect(result.explicitType).toBe("fix");
 		});
 
 		it("ignores unsupported prefix-like titles", () => {

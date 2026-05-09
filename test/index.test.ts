@@ -74,6 +74,22 @@ describe("generateBranchName", () => {
 		expect(result).toBe("docs-readme");
 	});
 
+	it("does not duplicate loose slash-delimited conventional types", () => {
+		const result = generateBranchName("Feat/manual rr calibration", {
+			separator: "-",
+			addRandomSuffix: false,
+		});
+		expect(result).toBe("feat-manual-rr-calibration");
+	});
+
+	it("does not duplicate repeated type from conventional commit subject", () => {
+		const result = generateBranchName("fix: fix-proxy-route-order", {
+			separator: "-",
+			addRandomSuffix: false,
+		});
+		expect(result).toBe("fix-proxy-route-order");
+	});
+
 	it("returns feat/unknown for empty input", () => {
 		const result = generateBranchName("", { addRandomSuffix: false });
 		expect(result).toBe("feat/unknown");

@@ -71,13 +71,22 @@ function cleanSubject(subject: string): string {
 	return subject.replace(/\s+/g, " ").trim();
 }
 
+function stripRepeatedSubjectType(subject: string, type: string): string {
+	const repeated = new RegExp(`^${type}(?:[-_:/\\s]+)(.+)$`, "i");
+	const match = subject.match(repeated);
+	return match?.[1]?.trim() ?? subject;
+}
+
 function conventionalResult(
 	type: string | undefined,
 	scope: string | undefined,
 	subject: string | undefined,
 ): { summary: string; type: string } | null {
 	const normalizedType = type?.toLowerCase();
-	const normalizedSubject = subject ? cleanSubject(subject) : "";
+	const normalizedSubject =
+		subject && normalizedType
+			? stripRepeatedSubjectType(cleanSubject(subject), normalizedType)
+			: "";
 
 	if (
 		!normalizedType ||
@@ -103,6 +112,13 @@ function tryConventionalCommitTitle(
 	);
 	if (strict) {
 		return conventionalResult(strict[1], strict[2], strict[4]);
+	}
+
+	const loose = input.match(
+		/^\s*\(?([a-z][a-z0-9-]*)(?:\(([^)]*)\))?(!)?\)?\s*\/\s*([\s\S]+?)\s*$/i,
+	);
+	if (loose) {
+		return conventionalResult(loose[1], loose[2], loose[4]);
 	}
 
 	return null;
