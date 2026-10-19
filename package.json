@@ -30,9 +30,10 @@
 		"worktree",
 		"name",
 		"generator",
-		"nlp"
+		"nlp",
+		"conventional-commits"
 	],
-	"author": "Jona Schwarz (https://github.com/jschwxrz)",
+	"author": "Jona Schwarz (https://jonaschwarz.com)",
 	"license": "MIT",
 	"repository": {
 		"type": "git",

@@ -1,6 +1,10 @@
 # nbranch
 
+[![npm](https://img.shields.io/npm/v/nbranch)](https://www.npmjs.com/package/nbranch)
+
 Generate meaningful git branch names from task descriptions using NLP.
+
+[npm](https://www.npmjs.com/package/nbranch) · [GitHub](https://github.com/jschwxrz/nbranch)
 
 ```
 "Fix the login page crash on mobile" → fix/login-page-crash-mobile
@@ -62,3 +66,7 @@ The generator runs a 4-stage NLP pipeline:
 3. **Format** — Assembles `type/keyword-slug`, sanitizes to URL-safe characters, truncates on word boundaries, and optionally appends a random suffix for uniqueness.
 
 4. **Output** — Returns the branch name along with metadata (type, keywords, issue number).
+
+## License
+
+MIT © [Jona Schwarz](https://jonaschwarz.com)
